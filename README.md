@@ -1,15 +1,15 @@
 # Handwritten Image Classification
 
-This project uses a Convolutional Neural Network (CNN) to classify images into categories based on training data. It preprocesses images, trains a model, and allows predictions on new unseen images.
+This project uses a Convolutional Neural Network (CNN) to classify images into categories based on training data. It preprocesses images, trains a model, and allows predictions on new unseen images (Hindi Language Letters in this Case).
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/
-cd 
+git clone KARSRV/Hindi-Language-Image-Classification
+cd Hindi-Language-Image-Classification
 ```
 
 ### 2.Install dependencies
